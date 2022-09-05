@@ -19,7 +19,8 @@ CSS Modulesの`composes`が、Visual Studio Codeのバリデータに「CSSに�
 2. 「css lint validate」で検索。
 3. 「CSS > Lint: Valid Properties」に`composes`を追加。
 
-![css-valid-properties settings](https://user-images.githubusercontent.com/49944455/188442067-2cfc3454-dbb0-4f28-b725-007685f762a8.jpg)
+![css-valid-properties](https://user-images.githubusercontent.com/49944455/188520414-bdd9ba69-83f5-42cb-9c17-f8b3450f5e55.jpg)
+
 
 ### CSS Modulesのシンタックスハイライト
 
