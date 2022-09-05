@@ -1,6 +1,31 @@
 『作って学ぶ Next.js/React Webサイト構築』のサポートwiki です。
 変更等があれば追加していきます。
 
+## CSS Modulesの「composes」とVisual Studio Code
+
+### 問題
+
+CSS Modulesの`composes`（書籍P.92など）を使うと、Visual Studio Codeで「Unknown property: 'composes'」とWarningが出る。
+
+### Warningの原因
+
+CSS Modulesの`composes`が、Visual Studio Codeのバリデータに「CSSに存在しないプロパティ」と認識されるのが原因です。
+
+### Warningの解決方法
+
+`composes`を「正しいプロパティ」として登録します。
+
+1. 「管理」から「設定」を選択。
+2. 「css lint validate」で検索。
+3. 「CSS > Lint: Valid Properties」に`composes`を追加。
+
+![css-valid-properties settings](https://user-images.githubusercontent.com/49944455/188442067-2cfc3454-dbb0-4f28-b725-007685f762a8.jpg)
+
+### CSS Modulesのシンタックスハイライト
+
+機能拡張の「[CSS Modules Syntax Highlighter](https://marketplace.visualstudio.com/items?itemName=andrewleedham.vscode-css-modules)」などを利用すると、CSS Modulesのシンタックスハイライトを行うことができます。なお、この機能拡張を利用する場合でも、`composes`のWarningを消すには上記の設定が必要です。
+
+
 ## セットアップPDF
 
 #### ver.1.1 ［2022年8月19日更新］
