@@ -1,6 +1,15 @@
 『作って学ぶ Next.js/React Webサイト構築』のサポートwiki です。
 変更等があれば追加していきます。
 
+## セットアップPDF
+
+#### ver.1.2 ［2022年9月6日更新］
+- P.30に「CSS ModulesのcomposesとVisual Studio Code」を追加しました。
+
+#### ver.1.1 ［2022年8月19日更新］
+- P.2にPDFの使い方を追加しました。
+
+
 ## CSS Modulesの「composes」とVisual Studio Code
 
 ### 問題
@@ -26,11 +35,6 @@ CSS Modulesの`composes`が、Visual Studio Codeのバリデータに「CSSに�
 
 機能拡張の「[CSS Modules Syntax Highlighter](https://marketplace.visualstudio.com/items?itemName=andrewleedham.vscode-css-modules)」などを利用すると、CSS Modulesのシンタックスハイライトを行うことができます。なお、この機能拡張を利用する場合でも、`composes`のWarningを消すには上記の設定が必要です。
 
-
-## セットアップPDF
-
-#### ver.1.1 ［2022年8月19日更新］
-- P.2にPDFの使い方を追加しました。
 
 ## 初版第1刷の正誤情報
 ［2022年8月17日更新（P.21、313の情報を追加）］
