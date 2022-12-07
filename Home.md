@@ -1,6 +1,25 @@
 『作って学ぶ Next.js/React Webサイト構築』のサポートwiki です。
 変更等があれば追加していきます。
 
+## eslint-config-nextの更新
+
+npm run buildを実行した際に、次のようなエラーが表示されるケースがあります。
+
+```sh
+Failed to compile.
+
+./components/nav.js
+19:16  Error: Unknown property 'jsx' found  react/no-unknown-property
+19:20  Error: Unknown property 'global' found  react/no-unknown-property
+```
+
+これは、eslint-plugin-reactのバージョンアップが原因で、styled-jsxの属性に反応しています。
+
+eslint-config-nextを更新することで解決できます。
+
+```bash
+npm install eslint@latest eslint-config-next@latest
+```
 
 ## Next.js 13対応
 
