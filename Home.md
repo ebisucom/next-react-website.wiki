@@ -1,6 +1,15 @@
 『作って学ぶ Next.js/React Webサイト構築』のサポートwiki です。
 変更等があれば追加していきます。
 
+## Next.js 13対応
+- 「Next.js 13対応ガイド」でのappDirへの移行に関して：  
+現時点でのappDirでは書籍サンプルと同等のものを安定した形で実現できません。head.jsやnext/linkといった基本的な部分の変化も多く、このあたりが落ち着くまでPDFの更新は先送りさせていただきます。［2022年1月12日］
+
+- 著者NOTE「[Next.js 13のnext/image（next/future/image）へ移行する](https://ebisu.com/note/next-image-migration/)」を公開しました［2022年1月12日］
+
+- 「Next.js 13 対応ガイド（速報版）【next13.pdf】」を追加しました。［2022年10月26日］
+
+
 ## eslint-config-nextの更新
 
 npm run buildを実行した際に、次のようなエラーが表示されるケースがあります。
@@ -20,10 +29,6 @@ eslint-config-nextを更新することで解決できます。
 ```bash
 npm install eslint@latest eslint-config-next@latest
 ```
-
-## Next.js 13対応
-
-- 「Next.js 13 対応ガイド（速報版）【next13.pdf】」を追加しました。［2022年10月26日］
 
 
 ## セットアップPDF
