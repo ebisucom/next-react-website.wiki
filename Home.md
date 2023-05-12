@@ -3,9 +3,9 @@
 
 ## Next.js 13対応
 - 「Next.js 13対応ガイド」でのappDirへの移行に関して：  
-現時点でのappDirでは書籍サンプルと同等のものを安定した形で実現できません。head.jsやnext/linkといった基本的な部分の変化も多く、このあたりが落ち着くまでPDFの更新は先送りさせていただきます。［2022年1月12日］
+現時点でのappDirでは書籍サンプルと同等のものを安定した形で実現できません。head.jsやnext/linkといった基本的な部分の変化も多く、このあたりが落ち着くまでPDFの更新は先送りさせていただきます。［2023年1月12日］
 
-- 著者NOTE「[Next.js 13のnext/image（next/future/image）へ移行する](https://ebisu.com/note/next-image-migration/)」を公開しました［2022年1月12日］
+- 著者NOTE「[Next.js 13のnext/image（next/future/image）へ移行する](https://ebisu.com/note/next-image-migration/)」を公開しました［2023年1月12日］
 
 - 「Next.js 13 対応ガイド（速報版）【next13.pdf】」を追加しました。［2022年10月26日］
 
@@ -55,10 +55,10 @@ CSS Modulesの`composes`が、Visual Studio Codeのバリデータに「CSSに�
 `composes`を「正しいプロパティ」として登録します。
 
 1. 「管理」から「設定」を選択。
-2. 「css lint validate」で検索。
+2. 「css lint valid」で検索。
 3. 「CSS > Lint: Valid Properties」に`composes`を追加。
 
-![css-valid-properties](https://user-images.githubusercontent.com/49944455/188520414-bdd9ba69-83f5-42cb-9c17-f8b3450f5e55.jpg)
+![css-valid-properties](https://github.com/ebisucom/next-react-website/assets/49944455/91748050-3e75-4f2e-a07e-b4a6e80ec1dd)
 
 
 ### CSS Modulesのシンタックスハイライト
