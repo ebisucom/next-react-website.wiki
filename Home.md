@@ -2,7 +2,10 @@
 変更等があれば追加していきます。
 
 ## Next.js 13対応
-- 「Next.js 13対応ガイド」でのappDirへの移行に関して：  
+
+- Next.js 13.4 で App Router が Stable になり、13.4.3 で本書の範囲で問題がなくなったため、「Next.js 13 対応ガイド」（next13.pdf）を速報版から更新しました。「Next.js 13で本書を進める方法」と「本書のプロジェクトをApp Routerへ移行する方法」をまとめています。［2023年7月5日］
+
+- 「Next.js 13 対応ガイド」でのappDirへの移行に関して：  
 現時点でのappDirでは書籍サンプルと同等のものを安定した形で実現できません。head.jsやnext/linkといった基本的な部分の変化も多く、このあたりが落ち着くまでPDFの更新は先送りさせていただきます。［2023年1月12日］
 
 - 著者NOTE「[Next.js 13のnext/image（next/future/image）へ移行する](https://ebisu.com/note/next-image-migration/)」を公開しました［2023年1月12日］
