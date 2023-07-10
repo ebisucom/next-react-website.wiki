@@ -3,6 +3,10 @@
 
 ## Next.js 13対応
 
+- 「Next.js 13 対応ガイド」P.36 に誤植がありましたので修正しました。[2023年7月11日]
+  - 誤： `export default async function Post({ param }) {`
+  - 正： `export default async function Post({ params }) {`
+
 - Next.js 13.4 で App Router が Stable になり、13.4.3 で本書の範囲で問題がなくなったため、「Next.js 13 対応ガイド」（next13.pdf）を速報版から更新しました。「Next.js 13で本書を進める方法」と「本書のプロジェクトをApp Routerへ移行する方法」をまとめています。［2023年7月5日］
 
 - 「Next.js 13 対応ガイド」でのappDirへの移行に関して：  
